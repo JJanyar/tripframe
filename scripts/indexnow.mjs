@@ -44,15 +44,15 @@ async function waitLive(urls) {
 }
 
 const args = process.argv.slice(2);
-const urls = args[0] === '--all' ? await sitemapUrls() : await urlsFor(args);
+const all = args[0] === '--all';
+// After a push, wait for the deploy first: the site pages come from the live sitemap, which then includes new pages.
+if (!all) await sleep(120000);
+const urls = all ? await sitemapUrls() : await urlsFor(args);
 if (!urls.length) {
   console.log('No pages to submit.');
   process.exit(0);
 }
-if (args[0] !== '--all') {
-  await sleep(120000); // the deploy usually takes about a minute
-  if (!(await waitLive(urls))) throw new Error(`${urls[0]} is not live after 10 minutes`);
-}
+if (!all && !(await waitLive(urls))) throw new Error(`${urls[0]} is not live after 10 minutes`);
 const host = new URL(SITE).host;
 for (let i = 0; i < urls.length; i += 10000) {
   const res = await fetch('https://www.bing.com/indexnow', {

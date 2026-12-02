@@ -23,6 +23,7 @@ export const PAGES = [
   { id: 'how', path: 'how-it-works/' },
   { id: 'faq', path: 'faq/' },
   { id: 'privacy', path: 'privacy/' },
+  { id: 'terms', path: 'terms/' },
 ];
 const FAQ_COUNT = 12;
 
@@ -90,7 +91,7 @@ function structuredData(page, lang, s) {
     return { '@context': 'https://schema.org', '@graph': [{ ...webPage, '@type': 'FAQPage', mainEntity: faq }, crumbs(s['h.nav.faq'])] };
   }
   if (page.id !== 'home') {
-    const name = s[{ features: 'h.nav.features', dashcams: 'h.nav.dashcams', how: 'h.nav.how', privacy: 'h.nav.privacy' }[page.id]];
+    const name = s[{ features: 'h.nav.features', dashcams: 'h.nav.dashcams', how: 'h.nav.how', privacy: 'h.nav.privacy', terms: 'h.nav.terms' }[page.id]];
     return { '@context': 'https://schema.org', '@graph': [webPage, crumbs(name)] };
   }
   return {

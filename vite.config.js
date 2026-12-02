@@ -17,6 +17,7 @@ export default defineConfig({
         how: page('how-it-works'),
         faq: page('faq'),
         privacy: page('privacy'),
+        terms: page('terms'),
         app: page('app'),
         blog: page('blog'),
         notFound: resolve(import.meta.dirname, '404.html'),

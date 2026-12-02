@@ -137,6 +137,12 @@
   color: var(--ink-2);
 }
 
+.page-updated {
+  margin-top: -12px;
+  color: var(--ink-3);
+  font-size: 14px;
+}
+
 .page-jump {
   display: flex;
   flex-wrap: wrap;
