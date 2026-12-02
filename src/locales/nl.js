@@ -534,5 +534,6 @@ export default {
   "ts.law.body": "Op deze voorwaarden is Nederlands recht van toepassing. Geschillen gaan naar de bevoegde rechter in Nederland, tenzij je als consument het recht hebt naar een rechter in je eigen woonplaats te gaan.",
   "ts.contact.title": "Vragen",
   "ts.contact.body": "Vragen over deze voorwaarden, of een probleem gevonden? Open een issue op GitHub.",
-  "ts.contact.link": "Tripframe op GitHub"
+  "ts.contact.link": "Tripframe op GitHub",
+  "a.back": "Terug"
 };

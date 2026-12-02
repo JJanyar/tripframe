@@ -510,5 +510,6 @@ export default {
   "ts.law.body": "A questi termini si applica la legge olandese. Le controversie sono di competenza del tribunale nei Paesi Bassi, salvo che la legge sui consumatori ti dia il diritto di rivolgerti al tribunale del tuo luogo di residenza.",
   "ts.contact.title": "Domande",
   "ts.contact.body": "Domande su questi termini o hai trovato un problema? Apri una issue su GitHub.",
-  "ts.contact.link": "Tripframe su GitHub"
+  "ts.contact.link": "Tripframe su GitHub",
+  "a.back": "Indietro"
 };

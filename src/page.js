@@ -25,6 +25,15 @@ for (const el of document.querySelectorAll('[data-icon]')) {
 const nav = document.getElementById('nav');
 addEventListener('scroll', () => nav.classList.toggle('scrolled', scrollY > 8), { passive: true });
 
+// "Back" returns to the page you came from on this site; from elsewhere it follows its link (the homepage).
+for (const a of document.querySelectorAll('[data-back]')) {
+  a.addEventListener('click', (e) => {
+    if (!document.referrer || new URL(document.referrer).origin !== location.origin || history.length < 2) return;
+    e.preventDefault();
+    history.back();
+  });
+}
+
 // ---------- language ----------
 
 // Every page is built once per language; the build lists the translations as hreflang links.

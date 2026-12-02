@@ -534,5 +534,6 @@ export default {
   "ts.law.body": "Dutch law applies to these terms. Disputes go to the competent court in the Netherlands, unless consumer law gives you the right to go to a court where you live.",
   "ts.contact.title": "Questions",
   "ts.contact.body": "Questions about these terms, or found a problem? Open an issue on GitHub.",
-  "ts.contact.link": "Tripframe on GitHub"
+  "ts.contact.link": "Tripframe on GitHub",
+  "a.back": "Back"
 };

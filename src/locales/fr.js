@@ -510,5 +510,6 @@ export default {
   "ts.law.body": "Ces conditions sont régies par le droit néerlandais. Les litiges relèvent du tribunal compétent aux Pays-Bas, sauf si le droit de la consommation vous permet de saisir un tribunal de votre lieu de résidence.",
   "ts.contact.title": "Questions",
   "ts.contact.body": "Une question sur ces conditions ou un problème ? Ouvrez une issue sur GitHub.",
-  "ts.contact.link": "Tripframe sur GitHub"
+  "ts.contact.link": "Tripframe sur GitHub",
+  "a.back": "Retour"
 };

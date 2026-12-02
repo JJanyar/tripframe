@@ -534,5 +534,6 @@ export default {
   "ts.law.body": "Für diese Bedingungen gilt niederländisches Recht. Zuständig ist das Gericht in den Niederlanden, sofern dir das Verbraucherrecht nicht das Recht gibt, ein Gericht an deinem Wohnort anzurufen.",
   "ts.contact.title": "Fragen",
   "ts.contact.body": "Fragen zu diesen Bedingungen oder ein Problem gefunden? Eröffne ein Issue auf GitHub.",
-  "ts.contact.link": "Tripframe auf GitHub"
+  "ts.contact.link": "Tripframe auf GitHub",
+  "a.back": "Zurück"
 };

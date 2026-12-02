@@ -510,5 +510,6 @@ export default {
   "ts.law.body": "Estos términos se rigen por la ley neerlandesa. Los litigios corresponden al tribunal competente de los Países Bajos, salvo que la ley de consumo te dé derecho a acudir a un tribunal de tu lugar de residencia.",
   "ts.contact.title": "Preguntas",
   "ts.contact.body": "¿Preguntas sobre estos términos o has encontrado un problema? Abre un issue en GitHub.",
-  "ts.contact.link": "Tripframe en GitHub"
+  "ts.contact.link": "Tripframe en GitHub",
+  "a.back": "Volver"
 };

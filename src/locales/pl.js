@@ -510,5 +510,6 @@ export default {
   "ts.law.body": "Regulamin podlega prawu holenderskiemu. Spory rozstrzyga właściwy sąd w Holandii, chyba że przepisy konsumenckie dają Ci prawo do sądu w miejscu zamieszkania.",
   "ts.contact.title": "Pytania",
   "ts.contact.body": "Masz pytania dotyczące regulaminu lub znalazłeś problem? Otwórz zgłoszenie (issue) na GitHubie.",
-  "ts.contact.link": "Tripframe na GitHubie"
+  "ts.contact.link": "Tripframe na GitHubie",
+  "a.back": "Wstecz"
 };

@@ -526,5 +526,6 @@ export default {
   "ts.law.body": "이 약관에는 네덜란드 법이 적용됩니다. 분쟁은 네덜란드의 관할 법원에서 다루며, 소비자법에 따라 거주지 법원에 제소할 권리가 있는 경우는 예외입니다.",
   "ts.contact.title": "문의",
   "ts.contact.body": "약관에 대한 질문이 있거나 문제를 발견했나요? GitHub에 이슈를 올려 주세요.",
-  "ts.contact.link": "GitHub의 Tripframe"
+  "ts.contact.link": "GitHub의 Tripframe",
+  "a.back": "뒤로"
 };

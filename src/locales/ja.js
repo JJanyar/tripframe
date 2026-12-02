@@ -526,5 +526,6 @@ export default {
   "ts.law.body": "この規約にはオランダ法が適用されます。紛争はオランダの管轄裁判所で扱います。ただし、消費者法により居住地の裁判所に訴える権利がある場合はこの限りではありません。",
   "ts.contact.title": "お問い合わせ",
   "ts.contact.body": "規約について質問がある場合や問題を見つけた場合は、GitHub で issue を作成してください。",
-  "ts.contact.link": "GitHub の Tripframe"
+  "ts.contact.link": "GitHub の Tripframe",
+  "a.back": "戻る"
 };

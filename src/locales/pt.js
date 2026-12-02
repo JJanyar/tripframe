@@ -510,5 +510,6 @@ export default {
   "ts.law.body": "Estes termos são regidos pela lei holandesa. Disputas vão para o tribunal competente nos Países Baixos, a menos que a lei do consumidor lhe dê o direito de recorrer a um tribunal onde você mora.",
   "ts.contact.title": "Dúvidas",
   "ts.contact.body": "Dúvidas sobre estes termos ou encontrou um problema? Abra uma issue no GitHub.",
-  "ts.contact.link": "Tripframe no GitHub"
+  "ts.contact.link": "Tripframe no GitHub",
+  "a.back": "Voltar"
 };
