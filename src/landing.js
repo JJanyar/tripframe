@@ -9,8 +9,11 @@ mountDecode();
 // ---------- demo: the app itself, on sample clips ----------
 
 const demo = document.getElementById('demo-app');
-const demoSrc = () => (demo.src = `/app/?demo=${getLang()}`);
-ready.then(demoSrc);
+let demoOn = false;
+const demoSrc = () => demoOn && (demo.src = `/app/?demo=${getLang()}`);
+// The demo fetches its sample clips (about 6 MB), so it starts only once it is nearly on screen.
+const loadDemo = () => !demoOn && ((demoOn = true), ready.then(demoSrc));
+new IntersectionObserver(([e], io) => e.isIntersecting && (io.disconnect(), loadDemo()), { rootMargin: '200px' }).observe(demo);
 onLangChange(demoSrc);
 const wait = async (ok, ms) => {
   for (let i = 0; i < ms / 100 && !ok(); i++) await new Promise((r) => setTimeout(r, 100));
@@ -19,6 +22,7 @@ const wait = async (ok, ms) => {
 
 // The shortcut keys shown on this page work on the demo, the same as in the app.
 async function demoKey(key) {
+  loadDemo();
   demo.loading = 'eager';
   const r = demo.getBoundingClientRect();
   if (r.top < 0 || r.bottom > innerHeight) demo.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth', block: 'center' });
