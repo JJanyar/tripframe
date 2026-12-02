@@ -1,4 +1,4 @@
-// Tells Bing (and Yandex, Seznam, Naver) about new and changed pages through IndexNow.
+// Tells Bing about new and changed pages through IndexNow; Bing shares them with the other IndexNow engines.
 //   node scripts/indexnow.mjs <changed file> …   pages for these repository files (the GitHub Action passes the push's files)
 //   node scripts/indexnow.mjs --all             every URL in the live sitemap
 // The key file public/<KEY>.txt proves the submission comes from the site.
@@ -55,7 +55,7 @@ if (args[0] !== '--all') {
 }
 const host = new URL(SITE).host;
 for (let i = 0; i < urls.length; i += 10000) {
-  const res = await fetch('https://api.indexnow.org/indexnow', {
+  const res = await fetch('https://www.bing.com/indexnow', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json; charset=utf-8' },
     body: JSON.stringify({ host, key: KEY, keyLocation: `${SITE}/${KEY}.txt`, urlList: urls.slice(i, i + 10000) }),
