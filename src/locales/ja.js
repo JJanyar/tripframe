@@ -399,7 +399,7 @@ export default {
   "fe.export.l3": "トリップのクリップを再エンコードなしで 1 本の動画に結合し、ルートは GPX で保存",
   "fe.export.l4": "ルートを GPX、KML、CSV、GeoJSON で書き出し",
   "fe.keys.body": "プレーヤーで ? を押すと、すべて表示されます。",
-  "meta.dashcams.title": "対応ドライブレコーダー：Viofo、BlackVue、Thinkware、Nextbase、70mai ほか | Tripframe",
+  "meta.dashcams.title": "対応ドライブレコーダー：Viofo、BlackVue、Thinkware ほか | Tripframe",
   "meta.dashcams.description": "Tripframe が読み取れるドラレコ：Viofo、BlackVue、Thinkware、Nextbase、70mai、Garmin、Vantrue、Rexing、Redtiger、Tesla、GoPro のファイル名の日付とカメラ、イベント、駐車監視、GPS。",
   "dc.title": "お使いのドラレコに対応",
   "dc.lead": "Tripframe はファイル名から日付、時刻、カメラ、録画の種類を読み取り、ブランドが Tripframe の知っている形式で保存していれば、動画の中から GPS の軌跡も読み取ります。",
@@ -489,5 +489,7 @@ export default {
   "v.saveStopped": "保存を中止しました。何も保存されていません。",
   "vs.options": "動画オプション",
   "vs.size": "2 カメラのサイズ",
-  "vs.note": "ピクチャーインピクチャーと左右並びはこのサイズで描き直します。トリップを 1 本の動画にするときも同じです。大きいほど時間がかかり、ファイルも大きくなります。カメラ 1 台の場合は元のファイルを保存します。"
+  "vs.note": "ピクチャーインピクチャーと左右並びはこのサイズで描き直します。トリップを 1 本の動画にするときも同じです。大きいほど時間がかかり、ファイルも大きくなります。カメラ 1 台の場合は元のファイルを保存します。",
+  "b.by": "著者：{name}",
+  "f.credit": "ウェブサイト制作：<a href=\"https://sintelstudio.nl\">Sintel Studio</a>"
 };

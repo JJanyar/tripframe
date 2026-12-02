@@ -11,8 +11,13 @@ import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 
 import { marked } from 'marked';
 import { LANGS, LOCALE } from './src/locales/langs.js';
 import { SITE, fill, loadStrings } from './seo.js';
+import { card as shareImage } from './og.js';
 
 const DIR = resolve(import.meta.dirname, 'blog/posts');
+const AUTHOR = 'Jan M.';
+// Manrope has no Korean or Japanese letters: those posts share the English share image.
+const imageLang = (lang) => (lang === 'ko' || lang === 'ja' ? 'en' : lang);
+const imageUrl = (lang, slug) => `${SITE}/og/blog/${imageLang(lang)}/${slug}.png`;
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const prefix = (lang) => (lang === 'en' ? '' : `/${lang}`);
@@ -114,7 +119,7 @@ function postBody(p, posts, lang, s) {
   const day = p.updated || p.date;
   return `<div class="post-layout">
 <article class="post">
-<p class="post-meta"><a href="/blog/">${esc(s['h.nav.blog'])}</a><span aria-hidden="true">/</span><time datetime="${day}">${niceDate(day, lang)}</time><span aria-hidden="true">/</span><span>${s['b.read'].replace('{n}', p.minutes)}</span></p>
+<p class="post-meta"><a href="/blog/">${esc(s['h.nav.blog'])}</a><span aria-hidden="true">/</span><span>${esc(s['b.by'].replace('{name}', AUTHOR))}</span><span aria-hidden="true">/</span><time datetime="${day}">${niceDate(day, lang)}</time><span aria-hidden="true">/</span><span>${s['b.read'].replace('{n}', p.minutes)}</span></p>
 <h1 class="headline">${esc(p.title)}</h1>
 <p class="post-lead">${esc(p.description)}</p>
 <div class="prose">${p.body}</div>
@@ -163,7 +168,8 @@ function indexHead(lang, s, all) {
 
 function postHead(p, lang, s, all) {
   return head({
-    title: `${p.title} | Tripframe`,
+    // The site name only when the title still fits in a search result (about 60 characters).
+    title: p.title.length <= 48 ? `${p.title} | Tripframe` : p.title,
     description: p.description,
     lang,
     slug: p.slug,
@@ -181,8 +187,8 @@ function postHead(p, lang, s, all) {
           dateModified: p.updated || p.date,
           inLanguage: LOCALE[lang],
           timeRequired: `PT${p.minutes}M`,
-          image: `${SITE}/video/tripframe.jpg`,
-          author: publisher(),
+          image: imageUrl(lang, p.slug),
+          author: { '@type': 'Person', name: AUTHOR },
           publisher: publisher(),
         },
         {
@@ -239,7 +245,14 @@ export default function blog() {
           writeFileSync(resolve(dir, 'index.html'), localizeLinks(html, lang, all));
         };
         if (lang !== 'en') write('', swap(swap(base, 'head', indexHead(lang, s, all)), 'blog', indexBody(all[lang], lang, s)));
-        for (const p of all[lang]) write(p.slug, swap(swap(base, 'head', postHead(p, lang, s, all)), 'blog', postBody(p, all[lang], lang, s)));
+        for (const p of all[lang]) {
+          const html = swap(swap(base, 'head', postHead(p, lang, s, all)), 'blog', postBody(p, all[lang], lang, s));
+          write(p.slug, html.replace(/(<meta property="og:image" content=")[^"]*/, `$1${imageUrl(lang, p.slug)}`));
+          if (imageLang(lang) !== lang) continue;
+          const dir = resolve(outDir, 'og/blog', lang);
+          mkdirSync(dir, { recursive: true });
+          writeFileSync(resolve(dir, `${p.slug}.png`), await shareImage(p.title, s['b.title']));
+        }
       }
     },
   };

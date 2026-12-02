@@ -399,7 +399,7 @@ export default {
   "fe.export.l3": "재인코딩 없이 한 주행의 클립을 동영상 하나로 합치고, 경로는 GPX로 저장",
   "fe.export.l4": "경로를 GPX, KML, CSV, GeoJSON으로 내보내기",
   "fe.keys.body": "플레이어에서 ?를 누르면 전체 목록이 표시됩니다.",
-  "meta.dashcams.title": "지원 블랙박스: Viofo, BlackVue, Thinkware, Nextbase, 70mai 등 | Tripframe",
+  "meta.dashcams.title": "지원 블랙박스: Viofo, BlackVue, Thinkware 등 | Tripframe",
   "meta.dashcams.description": "Tripframe이 읽는 블랙박스: Viofo, BlackVue, Thinkware, Nextbase, 70mai, Garmin, Vantrue, Rexing, Redtiger, Tesla, GoPro의 파일 이름 속 날짜와 카메라, 이벤트, 주차, GPS.",
   "dc.title": "내 블랙박스와 함께 작동합니다",
   "dc.lead": "Tripframe은 파일 이름에서 날짜, 시간, 카메라, 녹화 유형을 읽고, 브랜드가 Tripframe이 아는 형식으로 저장한 경우 영상 안에서 GPS 경로를 읽습니다.",
@@ -489,5 +489,7 @@ export default {
   "v.saveStopped": "저장을 중지했습니다. 아무것도 저장되지 않았습니다.",
   "vs.options": "동영상 옵션",
   "vs.size": "두 카메라 크기",
-  "vs.note": "화면 속 화면과 나란히 보기는 이 크기로 다시 그려집니다. 주행을 동영상 하나로 저장할 때도 같습니다. 클수록 오래 걸리고 파일도 커집니다. 카메라 하나는 원본 파일로 저장됩니다."
+  "vs.note": "화면 속 화면과 나란히 보기는 이 크기로 다시 그려집니다. 주행을 동영상 하나로 저장할 때도 같습니다. 클수록 오래 걸리고 파일도 커집니다. 카메라 하나는 원본 파일로 저장됩니다.",
+  "b.by": "글: {name}",
+  "f.credit": "웹사이트 제작: <a href=\"https://sintelstudio.nl\">Sintel Studio</a>"
 };

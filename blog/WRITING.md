@@ -4,8 +4,8 @@ Posts are Markdown files in `blog/posts/`. The file name is the URL: `blog/posts
 
 ```markdown
 ---
-title: The title, also the page title in Google (aim for under 65 characters)
-description: One or two sentences for search results (aim for 120 to 160 characters)
+title: The title, also the page title in Google (under 60 characters; " | Tripframe" is added only when it still fits)
+description: One or two sentences for search results (120 to 155 characters)
 date: 2026-11-07
 ---
 
@@ -23,7 +23,7 @@ Opening paragraph...
 - Only state facts you are sure of. Give prices as rough ranges "at the time of writing". No invented specs, test results or quotes.
 - Be honest about Tripframe: say what it does not do (camera settings, GPS for Thinkware/Nextbase/Garmin/70mai). Check /features/ and /dashcams/ for what it does.
 - Link to two or three related posts with `/blog/<slug>/` and to the app with `/app/`.
-- No images needed; the page design carries it.
+- No images needed: the build draws a share image from the title (og.js).
 - Every `##` heading becomes an entry in the table of contents next to the post, so keep headings short.
 
 ## Translations

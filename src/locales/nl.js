@@ -188,7 +188,7 @@ export default {
   "h.frame.key3": "slaat de clip op als video",
   "h.alt.junction": "Achtercamera op hetzelfde moment: een vrachtwagen en auto’s erachter op de snelweg",
   "meta.title": "Tripframe: gratis dashcamviewer in je browser",
-  "meta.description": "Open de SD-kaart van je dashcam in de browser en bekijk elke clip op dag en tijd. Voor en achter synchroon, frame voor frame, GPS-route op een kaart. Werkt met Viofo, BlackVue, Thinkware, 70mai en Nextbase. Gratis, er wordt niets geüpload.",
+  "meta.description": "Open de SD-kaart van je dashcam in de browser: elke clip op dag en tijd, voor en achter synchroon, GPS-route op een kaart. Gratis, er wordt niets geüpload.",
   "h.faq.q7": "Kan ik het ook voor andere mappen met foto’s en video’s gebruiken?",
   "h.faq.a7": "Ja. Elke map met foto’s en video’s wordt op dag en tijd gesorteerd, met de datum uit de bestandsnaam of anders de bestandsdatum: een export van je telefoon, een actiecamera of de kaart van een drone. Tripframe is gemaakt voor dashcams; dit is een handig tweede gebruik.",
   "v.mph": "mph",
@@ -407,7 +407,7 @@ export default {
   "fe.export.l3": "Voeg de clips van een rit samen tot één video zonder opnieuw te coderen, plus de route als GPX",
   "fe.export.l4": "Exporteer de route als GPX, KML, CSV of GeoJSON",
   "fe.keys.body": "Druk in de speler op ? om ze allemaal te zien.",
-  "meta.dashcams.title": "Ondersteunde dashcams: Viofo, BlackVue, Thinkware, Nextbase, 70mai en meer | Tripframe",
+  "meta.dashcams.title": "Ondersteunde dashcams: Viofo, BlackVue, Thinkware en meer",
   "meta.dashcams.description": "Welke dashcams Tripframe leest: Viofo, BlackVue, Thinkware, Nextbase, 70mai, Garmin, Vantrue, Rexing, Tesla en GoPro. Datum, camera, events, parkeren en GPS.",
   "dc.title": "Werkt met jouw dashcam",
   "dc.lead": "Tripframe leest datum, tijd, camera en soort opname uit de bestandsnamen, en het GPS-spoor uit de video als een merk dat opslaat in een formaat dat Tripframe kent.",
@@ -434,7 +434,7 @@ export default {
   "dc.gps.link": "Deel er een op GitHub",
   "dc.hevc.title": "H.265-video (HEVC)",
   "dc.hevc.link": "H.265-video afspelen",
-  "meta.how.title": "Zo werkt Tripframe: dashcambeelden bekijken in drie stappen | Tripframe",
+  "meta.how.title": "Zo werkt Tripframe: dashcambeelden in drie stappen",
   "meta.how.description": "Kaart erin, map kiezen, moment kiezen. Welke browsers werken, hoe H.265-video afspeelt en waarom niets wordt geïnstalleerd of geüpload.",
   "how.title": "Van SD-kaart naar het juiste moment",
   "how.lead": "Drie stappen, niets te installeren. Tripframe is een webpagina die je bestanden leest waar ze staan.",
@@ -497,5 +497,7 @@ export default {
   "v.saveStopped": "Opslaan gestopt. Er is niets opgeslagen.",
   "vs.options": "Video-opties",
   "vs.size": "Formaat voor twee camera’s",
-  "vs.note": "Beeld-in-beeld en naast elkaar worden op dit formaat opnieuw getekend, ook voor een rit als één video. Groter duurt langer en geeft grotere bestanden. Eén camera wordt als origineel bestand opgeslagen."
+  "vs.note": "Beeld-in-beeld en naast elkaar worden op dit formaat opnieuw getekend, ook voor een rit als één video. Groter duurt langer en geeft grotere bestanden. Eén camera wordt als origineel bestand opgeslagen.",
+  "b.by": "Door {name}",
+  "f.credit": "Website door <a href=\"https://sintelstudio.nl\">Sintel Studio</a>"
 };

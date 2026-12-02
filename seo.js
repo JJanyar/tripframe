@@ -145,7 +145,7 @@ function head(html, page, lang, s) {
   html = html.replace(/<title>[\s\S]*?<\/title>/, `<title>${esc(title)}</title>`);
   html = html.replace(/(<meta name="description" content=")[^"]*(")/, `$1${attr(description)}$2`);
   html = html.replace(/(<meta property="og:description" content=")[^"]*(")/, `$1${attr(description)}$2`);
-  if (page.id !== 'home') html = html.replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${attr(title)}$2`);
+  html = html.replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${attr(title)}$2`);
   html = html.replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${pageUrl(lang, page.path)}$2`);
   html = html.replace(/<!--seo-->[\s\S]*?<!--\/seo-->\n?/, '');
   const links = [
